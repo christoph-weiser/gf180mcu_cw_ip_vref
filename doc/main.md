@@ -167,6 +167,16 @@ The simulation results for the **SPDT** switch can be found here:
 | [dc_spdt_ron](spdt/dc_spdt_ron.md)                           | Ron                |
 
 
+## Layout and LVS
+
+The layout is created in a hierachical manner, such that the individual blocks
+can easily be extracted and used on their own. 
+
+The layout is extracted using the magic layout extraction flow. 
+LVS is then performed using netgen. 
+LVS can be rerun using the provided netlists in [validate/lvs](../validate/lvs).
+
+
 ## References
 
 - [1] H. Banba, "A CMOS Bandgap Reference Circuit with Sub-1-V Operation"
